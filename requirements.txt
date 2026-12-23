@@ -1,0 +1,9 @@
+opencv-python
+flask
+pyzbar
+requests
+validators
+colorama
+Fore
+Style
+decode
